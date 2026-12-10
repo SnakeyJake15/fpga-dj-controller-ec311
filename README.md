@@ -1,6 +1,6 @@
 FPGA DJ
 Jake Carbone, Matthew Dipoppo, Herbert Bonds, Marco Gonzalez;
-[link to video]
+Demo Link: https://youtu.be/X0URd9aLbMg
 
 This project was designed so that an FPGA could emulate the functions of a real DJ system.  It works with
 Mixxx, allowing you to play and edit tracks, add stems, audio effects, EQs, and more.  It works by sending
