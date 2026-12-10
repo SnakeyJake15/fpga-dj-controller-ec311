@@ -1,5 +1,6 @@
 FPGA DJ
 Jake Carbone, Matthew Dipoppo, Herbert Bonds, Marco Gonzalez;
+
 Demo Link: https://youtu.be/X0URd9aLbMg
 
 This project was designed so that an FPGA could emulate the functions of a real DJ system.  It works with
