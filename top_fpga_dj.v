@@ -64,7 +64,7 @@ module top_fpga_dj (
         .tx_busy(tx_busy)
     );
 
-    seven_seg_controller u_disp (
+    seven_seg_display u_disp (
         .clk(CLK100MHZ),
         .mode(current_mode),
         .value(display_val),
