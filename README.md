@@ -67,5 +67,5 @@ Because the board has a limited number of physical switches, `SW[15:14]` acts as
 | :--- | :--- | :--- | :--- |
 | **`00` (Stems & Cues)** | `SW[0]` – `SW[3]`<br>`BTNC`, `BTNU`, `BTND` | Vocals, Drums, Bass, Melodic Mute/Unmute<br>Cue Points 1, 2, 3 | `16` – `19`<br>`20` – `22` |
 | **`01` (EQ & Volume)** | `SW[3:0]`, `SW[7:4]`, `SW[11:8]`<br>`BTNU` / `BTND` | High EQ, Mid EQ, Low EQ<br>Volume ±5% | `23` – `25`<br>`26` |
-| **`10` (Filters & FX)** | `SW[3:0]`, `SW[7:4]`, `SW[11:8]`<br>`BTNC` | Low-Pass Filter, High-Pass Filter, Reverb<br>Reset All Controls to Default | `27` – `29`<br>All (`16`–`31`) |
+| **`10` (Filters & FX)** | `SW[3:0]`, `SW[7:4]`, `SW[11:8]`<br>`BTNC` | Echo, Fader Cuts, Reverb<br>Reset All Controls to Default | `27` – `29`<br>All (`16`–`31`) |
 | **`11` (Tempo & Key)** | `BTNC`<br>`BTNU` / `BTND`<br>`BTNL` / `BTNR` | Play / Pause Toggle<br>BPM Increase / Decrease<br>Key / Pitch Shift Down / Up | `30`<br>`31`<br>`32` / `33` |
