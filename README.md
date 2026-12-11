@@ -1,6 +1,6 @@
 # FPGA DJ
 
-**Team Members:** Jake Carbone, Matthew DiPoppo, Herbert Bonds, Marco Gonzalez  
+**Team Members:** Jake Carbone, Matthew DiPoppo, Herbert Bonds, Marco Gonzales
 **Project Demo Video:** [Watch Demo on YouTube](https://youtu.be/C38gkGwimcw)
 
 ---
